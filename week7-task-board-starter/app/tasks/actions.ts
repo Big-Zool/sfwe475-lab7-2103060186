@@ -2,6 +2,7 @@
 
 import { taskSchema } from '@/lib/schemas';
 import { store } from '@/lib/store';
+import { revalidatePath } from 'next/cache';
 
 export type FormState = { ok: boolean; errors: { title?: string[]; note?: string[] } };
 
@@ -12,5 +13,6 @@ export async function createTask(_prev: FormState, formData: FormData): Promise<
   });
   if (!parsed.success) return { ok: false, errors: parsed.error.flatten().fieldErrors };
   await store.add(parsed.data);
+  revalidatePath('/tasks');
   return { ok: true, errors: {} };
 }

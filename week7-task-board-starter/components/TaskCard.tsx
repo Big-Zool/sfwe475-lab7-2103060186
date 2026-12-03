@@ -1,3 +1,4 @@
+'use client';
 import Link from 'next/link';
 import { useState } from 'react';
 import type { Task } from '@/lib/schemas';
@@ -18,4 +19,3 @@ export function TaskCard({ task }: { task: Task }) {
     </li>
   );
 }
-// add use client to the top of the file to make this a client component
