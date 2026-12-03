@@ -11,7 +11,7 @@ export function NewTaskForm() {
   return (
     <form action={formAction}>
       <label htmlFor="title">Task title</label>
-      <input id="title" />
+      <input id="title" name="title" />
       <label htmlFor="note">Note (optional)</label>
       <input id="note" name="note" />
       <button>Add task</button>
