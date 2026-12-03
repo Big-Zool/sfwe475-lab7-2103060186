@@ -3,6 +3,7 @@
 import { useEffect, useRef } from 'react';
 import { useFormState } from 'react-dom';
 import { createTask, type FormState } from '@/app/tasks/actions';
+import { SubmitButton } from './SubmitButton';
 
 const initialState: FormState = { ok: false, errors: {} };
 
@@ -28,7 +29,7 @@ export function NewTaskForm() {
         {state.errors.note?.[0]}
       </p>
 
-      <button>Add task</button>
+      <SubmitButton />
     </form>
   );
 }
