@@ -9,5 +9,8 @@
 | 6 |        |             |
 
 ## Bug notes
-| Symptom | Boundary | Cause | Fix | Commit message |
-|---------|----------|-------|-----|----------------|
+| Symptom               | Boundary          | Cause | Fix | Commit message |
+|---------              |----------         |-------|-----|----------------|
+Red error box on /tasks
+
+
